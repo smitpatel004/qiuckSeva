@@ -1,0 +1,26 @@
+const {chromium}=require('playwright');const fs=require('fs');
+const stub=`window.supabase={createClient(){const uid='u1',T=window.__T={settings:[{type:'flat',flat:29,pct:5,max:99}],
+vendors:[{id:1,owner_id:'x',name:'Test Fix One',area:'Bopal',eta:45,cats:['laptop'],status:'live',open:true,rating_sum:9,n:2},{id:2,owner_id:'y',name:'Test Fix Two',area:'Gota',eta:60,cats:['screen'],status:'live',open:true,rating_sum:0,n:0},{id:3,owner_id:'u1',name:'My Shop',area:'Gota',eta:60,cats:['screen'],status:'pending',open:true,rating_sum:0,n:0}],
+items:[{id:1,vendor_id:1,cat:'laptop',name:'Laptop check-up',price:299,mins:45},{id:2,vendor_id:2,cat:'screen',name:'Screen',price:2999,mins:60}],
+vendor_contacts:[],order_otps:[{order_id:11,otp:'1234'}],order_parts:[],leads:[],admins:[{user_id:'u1'}],reviews:[],
+orders:[{id:10,customer_id:uid,vendor_id:1,lines:[{name:'Laptop check-up',price:299,q:2}],sub:598,fee:29,pay:'upi',name:'Asha <b>',phone:'9999999999',addr:'12 Test Road',slot:'x',st:'done'},{id:11,customer_id:uid,vendor_id:1,lines:[{name:'Laptop check-up',price:299,q:1}],sub:299,fee:29,pay:'upi',name:'Asha <b>',phone:'9999999999',addr:'12 Test Road',slot:'x',st:'accepted'}]};
+if(window.__EMPTY)T.vendors=[];window.__calls=[];
+const q=d=>{const p=Promise.resolve({data:d,error:null});for(const m of['select','order','eq','limit','delete','insert','update'])p[m]=()=>p;return p};
+return{from:n=>q(T[n]),rpc:(n,a)=>{__calls.push([n,a]);return q(n==='place_order'?12:n==='booking_contacts'?[{order_id:11,phone:'9999999999'}]:n==='sales_report'?[]:'ok')},auth:{onAuthStateChange:f=>setTimeout(()=>f('S',window.__ANON?null:{user:{id:uid}}),0),signOut(){},signInWithPassword:async()=>({data:{},error:{message:'Invalid login credentials'}})}}}}`;
+(async()=>{const b=await chromium.launch(),errs=[];const ok=(n,v)=>console.log(v?'ok  ':'FAIL',n);
+const mk=async(w,flags='')=>{const p=await b.newPage({viewport:{width:w,height:900}});p.on('pageerror',e=>errs.push(e.message));await p.route('**/*',r=>{const u=r.request().url();if(u==='http://qs.test/')return r.fulfill({contentType:'text/html',body:fs.readFileSync(require('path').join(__dirname,'..','public','index.html'),'utf8')});if(u.includes('supabase'))return r.fulfill({contentType:'text/javascript',body:flags+stub});return r.abort()});await p.goto('http://qs.test/');await p.waitForTimeout(300);return p};
+let p=await mk(1100);await p.screenshot({path:'home.png',fullPage:true});
+await p.click('text=Screen is cracked');ok('symptom filters',await p.locator('#list .shop').count()===1&&await p.isVisible('text=Try this first'));
+await p.fill('#q','zzz');await p.click('text=Show all shops');ok('clear',await p.locator('#list .shop').count()===2);
+await p.goto('http://qs.test/#shop-2');await p.click('[data-a=fav]');ok('fav button',await p.isVisible('text=♥ Saved'));
+await p.goto('http://qs.test/#home');ok('saved first',(await p.locator('#list .shop').first().innerText()).includes('Two'));
+await p.goto('http://qs.test/#bookings');await p.waitForTimeout(200);await p.screenshot({path:'book.png',fullPage:true});
+await p.click('[data-s=cancelled]');ok('cancel asks first',!await p.evaluate(()=>__calls.some(c=>c[0]==='order_action')));await p.click('text=Go back');
+await p.click('[data-s=cancelled]');await p.click('[data-ok]');await p.waitForTimeout(100);ok('cancel sent',await p.evaluate(()=>__calls.some(c=>c[0]==='order_action'&&c[1].p_order===11&&c[1].p_to==='cancelled')));
+await p.click('text=Book again');await p.click('main [data-a=checkout]');ok('prefill',await p.inputValue('#bn')==='Asha <b>'&&await p.inputValue('#ba')==='12 Test Road');console.log(await p.locator('#bs option').allInnerTexts());await p.screenshot({path:'check.png'});
+await p.click('text=Confirm booking');await p.waitForTimeout(200);const c=await p.evaluate(()=>__calls.find(c=>c[0]==='place_order')?.[1]);ok('order total',c?.p_fee===627&&c.p_items[1]===2);ok('success dialog',await p.isVisible('text=QS12'));await p.screenshot({path:'done.png'});await p.click('text=See my booking');
+await p.click('nav >> text=Vendor');await p.waitForTimeout(200);ok('checklist',await p.isVisible('text=1 of 3 steps done'));await p.click('text=Add services');ok('menu',await p.isVisible('#in'));await p.screenshot({path:'vendor.png',fullPage:true});
+await p.goto('http://qs.test/#admin');await p.waitForTimeout(150);await p.click('[data-a=vs][data-s=blocked]');ok('block asks',await p.isVisible('text=Block My Shop?'));await p.click('text=Go back');await p.click('text=Shops & payouts');await p.click('[data-a=settle]');ok('settle amount',await p.isVisible('text=has paid you ₹29'));
+p=await mk(375,'window.__EMPTY=1;window.__ANON=1;');await p.screenshot({path:'mobile.png',fullPage:true});ok('empty state',await p.isVisible('text=just getting started'));ok('no sideways scroll',await p.evaluate(()=>document.documentElement.scrollWidth<=375));
+await p.click('#auth');await p.fill('#le','a@b.co');await p.fill('#lp','password1');await p.check('#showpw');ok('show pw',await p.getAttribute('#lp','type')==='text');await p.click('button[value=in]');await p.waitForTimeout(100);ok('login msg',(await p.innerText('#toast')).includes('not right'));
+console.log('page errors',errs);await b.close()})();

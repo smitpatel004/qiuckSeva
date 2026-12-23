@@ -1,0 +1,402 @@
+Shops|દુકાનો|दुकानें
+Bookings|બુકિંગ|बुकिंग
+Vendor|દુકાનદાર|दुकानदार
+Admin|એડમિન|एडमिन
+Log in|લૉગ ઇન|लॉग इन
+Log out|લૉગ આઉટ|लॉग आउट
+Main|મુખ્ય|मुख्य
+Details|વિગતો|विवरण
+QuickSeva home|QuickSeva હોમ|QuickSeva होम
+Laptop, computer and IT repair shops in Ahmedabad|અમદાવાદમાં લેપટોપ, કમ્પ્યુટર અને IT રિપેર દુકાનો|अहमदाबाद में लैपटॉप, कंप्यूटर और IT रिपेयर दुकानें
+Compare repair shops near you. Book in minutes.|નજીકની રિપેર દુકાનો સરખાવો. મિનિટોમાં બુક કરો.|पास की रिपेयर दुकानों की तुलना करें. मिनटों में बुक करें.
+See every shop's price before you book. The technician comes home, and you pay after the fix.|બુક કરતાં પહેલાં દરેક દુકાનનો ભાવ જુઓ. ટેકનિશિયન ઘરે આવે છે, અને તમે રિપેર થયા પછી જ ચૂકવો છો.|बुक करने से पहले हर दुकान का दाम देखें. टेक्नीशियन घर आता है, और आप रिपेयर होने के बाद ही भुगतान करते हैं.
+Three repair shops connected to a laptop at home|ઘરના લેપટોપ સાથે જોડાયેલી ત્રણ રિપેર દુકાનો|घर के लैपटॉप से जुड़ी तीन रिपेयर दुकानें
+Your area|તમારો વિસ્તાર|आपका इलाका
+All areas|બધા વિસ્તાર|सभी इलाके
+Search shops and repairs|દુકાન અને રિપેર શોધો|दुकान और रिपेयर खोजें
+Try virus, SSD or printer|વાયરસ, SSD કે પ્રિન્ટર શોધો|वायरस, SSD या प्रिंटर खोजें
+Satellite|સેટેલાઇટ|सैटेलाइट
+Prahlad Nagar|પ્રહલાદ નગર|प्रह्लाद नगर
+Bopal|બોપલ|बोपल
+Navrangpura|નવરંગપુરા|नवरंगपुरा
+Vastrapur|વસ્ત્રાપુર|वस्त्रापुर
+Thaltej|થલતેજ|थलतेज
+SG Highway|એસ.જી. હાઇવે|एस.जी. हाईवे
+Maninagar|મણિનગર|मणिनगर
+Chandkheda|ચાંદખેડા|चांदखेड़ा
+Gota|ગોતા|गोता
+Naranpura|નારણપુરા|नारणपुरा
+Bodakdev|બોડકદેવ|बोडकदेव
+What needs fixing?|શું રિપેર કરવું છે?|क्या ठीक करवाना है?
+Laptop repair|લેપટોપ રિપેર|लैपटॉप रिपेयर
+Desktop repair|ડેસ્કટોપ રિપેર|डेस्कटॉप रिपेयर
+Screen change|સ્ક્રીન બદલવી|स्क्रीन बदलना
+Virus & Windows|વાયરસ અને Windows|वायरस और Windows
+Data recovery|ડેટા રિકવરી|डेटा रिकवरी
+RAM & SSD|RAM અને SSD|RAM और SSD
+Printer|પ્રિન્ટર|प्रिंटर
+Wi-Fi & network|Wi-Fi અને નેટવર્ક|Wi-Fi और नेटवर्क
+CCTV|CCTV|CCTV
+{0} shops|{0} માટેની દુકાનો|{0} की दुकानें
+Not sure what is wrong? Pick what you see.|શું ખરાબી છે તે ખબર નથી? જે દેખાય છે તે પસંદ કરો.|समझ नहीं आ रहा क्या खराबी है? जो दिख रहा है वह चुनें.
+It won't turn on|ચાલુ થતું નથી|चालू नहीं हो रहा
+It is very slow|ખૂબ ધીમું ચાલે છે|बहुत धीमा चल रहा है
+Screen is cracked or flickering|સ્ક્રીન તૂટેલી છે કે ઝબકે છે|स्क्रीन टूटी है या झिलमिला रही है
+Pop-ups or virus warnings|પૉપ-અપ કે વાયરસની ચેતવણી આવે છે|पॉप-अप या वायरस की चेतावनी आ रही है
+My files are missing|મારી ફાઇલો મળતી નથી|मेरी फाइलें नहीं मिल रहीं
+Printer won't print|પ્રિન્ટર પ્રિન્ટ કરતું નથી|प्रिंटर प्रिंट नहीं कर रहा
+Wi-Fi keeps dropping|Wi-Fi વારંવાર બંધ થાય છે|Wi-Fi बार-बार कट रहा है
+Try this first, it is free|પહેલાં આ અજમાવો, મફત છે|पहले यह आज़माएं, मुफ्त है
+Plug in the charger and wait 10 minutes. Then hold the power button for 30 seconds, let go and press it once.|ચાર્જર લગાવો અને 10 મિનિટ રાહ જુઓ. પછી પાવર બટન 30 સેકન્ડ દબાવી રાખો, છોડો અને એક વાર દબાવો.|चार्जर लगाएं और 10 मिनट रुकें. फिर पावर बटन 30 सेकंड दबाए रखें, छोड़ें और एक बार दबाएं.
+Restart it, close programs you are not using, and check that the drive still has free space.|રીસ્ટાર્ટ કરો, વપરાતા ન હોય તે પ્રોગ્રામ બંધ કરો, અને ડ્રાઇવમાં જગ્યા ખાલી છે કે નહીં તે જુઓ.|रीस्टार्ट करें, जो प्रोग्राम काम में नहीं हैं उन्हें बंद करें, और देखें कि ड्राइव में जगह खाली है या नहीं.
+If it only flickers, restart it once. If it is cracked, do not press on it, and copy your files while you still can.|ફક્ત ઝબકતી હોય તો એક વાર રીસ્ટાર્ટ કરો. તૂટેલી હોય તો તેના પર દબાણ ન આપો, અને શક્ય હોય ત્યાં સુધીમાં ફાઇલો કૉપી કરી લો.|सिर्फ झिलमिला रही हो तो एक बार रीस्टार्ट करें. टूटी हो तो उस पर दबाव न डालें, और जब तक चल रही है अपनी फाइलें कॉपी कर लें.
+Disconnect from the internet. Never call a phone number shown in a pop-up, and do not pay anyone through it.|ઇન્ટરનેટ બંધ કરો. પૉપ-અપમાં દેખાતા નંબર પર ક્યારેય ફોન ન કરો, અને તેના દ્વારા કોઈને પૈસા ન ચૂકવો.|इंटरनेट बंद करें. पॉप-अप में दिखे नंबर पर कभी फोन न करें, और उसके ज़रिए किसी को पैसे न दें.
+Look in the Recycle Bin. If they are not there, stop using the device, because saving new files can overwrite the lost ones.|Recycle Bin માં જુઓ. ત્યાં ન હોય તો ડિવાઇસ વાપરવાનું બંધ કરો, કારણ કે નવી ફાઇલો સેવ કરવાથી ખોવાયેલી ફાઇલો ભૂંસાઈ શકે છે.|Recycle Bin में देखें. वहां न हों तो डिवाइस चलाना बंद करें, क्योंकि नई फाइलें सेव करने से खोई हुई फाइलें मिट सकती हैं.
+Turn the printer and computer off and on, check the paper, and clear any stuck jobs.|પ્રિન્ટર અને કમ્પ્યુટર બંધ કરીને ચાલુ કરો, કાગળ તપાસો, અને અટકેલા પ્રિન્ટ કાઢી નાખો.|प्रिंटर और कंप्यूटर बंद करके चालू करें, कागज़ जांचें, और अटके हुए प्रिंट हटा दें.
+Unplug the router for 30 seconds, plug it back in and wait two minutes.|રાઉટરનો પ્લગ 30 સેકન્ડ કાઢી રાખો, પાછો લગાવો અને બે મિનિટ રાહ જુઓ.|राउटर का प्लग 30 सेकंड निकालकर रखें, वापस लगाएं और दो मिनट रुकें.
+Still stuck? Choose a shop for {0} below.|હજી ઠીક નથી થયું? નીચેથી {0} માટે દુકાન પસંદ કરો.|अब भी ठीक नहीं हुआ? नीचे {0} के लिए दुकान चुनें.
+Shops near you|તમારી નજીકની દુકાનો|आपके पास की दुकानें
+Open now|હમણાં ખુલ્લી|अभी खुली
+Sort shops|દુકાનોનો ક્રમ|दुकानों का क्रम
+Nearest first|નજીકની પહેલાં|पास वाली पहले
+Top rated|સૌથી વધુ રેટિંગ|सबसे ज़्यादा रेटिंग
+Lowest price|સૌથી ઓછો ભાવ|सबसे कम दाम
+Loading shops...|દુકાનો લોડ થાય છે...|दुकानें लोड हो रही हैं...
+No shop matches this search.|આ શોધ માટે કોઈ દુકાન મળી નથી.|इस खोज से कोई दुकान नहीं मिली.
+Show all shops|બધી દુકાનો બતાવો|सभी दुकानें दिखाएं
+We are just getting started in Ahmedabad|અમે અમદાવાદમાં હમણાં જ શરૂઆત કરી છે|हमने अहमदाबाद में अभी शुरुआत की है
+No shops are taking bookings yet. Please check back soon. If you run a repair shop, you can be the first.|હજી કોઈ દુકાન બુકિંગ લેતી નથી. થોડા સમય પછી ફરી જુઓ. તમારી રિપેર દુકાન હોય તો તમે પહેલા બની શકો છો.|अभी कोई दुकान बुकिंग नहीं ले रही. थोड़े समय बाद फिर देखें. आपकी रिपेयर दुकान है तो आप पहले बन सकते हैं.
+Add your shop|તમારી દુકાન ઉમેરો|अपनी दुकान जोड़ें
+Could not load shops. Check your connection and refresh.|દુકાનો લોડ થઈ નથી. ઇન્ટરનેટ તપાસો અને પેજ રિફ્રેશ કરો.|दुकानें लोड नहीं हुईं. इंटरनेट जांचें और पेज रिफ्रेश करें.
+New shop|નવી દુકાન|नई दुकान
+Saved|સેવ કરેલી|सेव की हुई
+♥ Saved|♥ સેવ કરેલી|♥ सेव की हुई
+♡ Save shop|♡ દુકાન સેવ કરો|♡ दुकान सेव करें
+Share|શેર કરો|शेयर करें
+{0} min|{0} મિનિટ|{0} मिनट
+Closed now|હમણાં બંધ|अभी बंद
+from {0}|{0} થી શરૂ|{0} से शुरू
+Price list coming soon|ભાવપત્રક જલદી આવશે|दाम की सूची जल्द आएगी
+Arrives in about {0} min|લગભગ {0} મિનિટમાં પહોંચશે|लगभग {0} मिनट में पहुंचेंगे
+How your visit works|વિઝિટ કેવી રીતે થાય છે|विज़िट कैसे होती है
+Choose a price|ભાવ પસંદ કરો|दाम चुनें
+Compare shops and see your full bill before you book.|દુકાનો સરખાવો અને બુક કરતાં પહેલાં આખું બિલ જુઓ.|दुकानों की तुलना करें और बुक करने से पहले पूरा बिल देखें.
+Share your OTP|OTP આપો|OTP बताएं
+Give the 4-digit code only when the technician is at your door.|ટેકનિશિયન તમારા દરવાજે આવે ત્યારે જ 4 અંકનો કોડ આપો.|टेक्नीशियन आपके दरवाज़े पर आए तभी 4 अंकों का कोड बताएं.
+Pay after the fix|રિપેર પછી ચૂકવો|रिपेयर के बाद भुगतान करें
+Pay the shop by UPI or cash once the repair is done.|રિપેર થઈ જાય પછી દુકાનને UPI કે રોકડથી ચૂકવો.|रिपेयर हो जाने पर दुकान को UPI या नकद से भुगतान करें.
+Good to know|જાણવા જેવું|जानने योग्य
+What if my device needs a spare part?|મારા ડિવાઇસમાં સ્પેરપાર્ટ જોઈએ તો?|अगर मेरे डिवाइस में स्पेयर पार्ट चाहिए तो?
+The shop sends you the part and its price in My bookings. It is added to your bill only if you approve it.|દુકાન મારા બુકિંગમાં પાર્ટ અને તેનો ભાવ મોકલે છે. તમે મંજૂર કરો તો જ તે બિલમાં ઉમેરાય છે.|दुकान मेरी बुकिंग में पार्ट और उसका दाम भेजती है. आप मंज़ूरी दें तभी वह बिल में जुड़ता है.
+Can I cancel?|શું હું રદ કરી શકું?|क्या मैं रद्द कर सकता/सकती हूं?
+Yes. You can cancel free until the technician starts travelling.|હા. ટેકનિશિયન નીકળે ત્યાં સુધી તમે મફતમાં રદ કરી શકો છો.|हां. टेक्नीशियन के निकलने तक आप मुफ्त में रद्द कर सकते हैं.
+What is the convenience fee?|સુવિધા ફી શું છે?|सुविधा शुल्क क्या है?
+You see the exact fee in your cart before you book. It is shown before you confirm.|બુક કરતાં પહેલાં કાર્ટમાં ચોક્કસ ફી દેખાય છે.|बुक करने से पहले कार्ट में सही शुल्क दिखता है.
+It is {0} for each booking. It is shown before you confirm.|દરેક બુકિંગ માટે {0} છે. કન્ફર્મ કરતાં પહેલાં તે દેખાય છે.|हर बुकिंग के लिए {0} है. कन्फर्म करने से पहले यह दिखता है.
+It is {0} of the services, and never more than {1}. It is shown before you confirm.|સર્વિસની રકમના {0} છે, અને {1} થી વધુ ક્યારેય નહીં. કન્ફર્મ કરતાં પહેલાં તે દેખાય છે.|सर्विस की रकम का {0} है, और {1} से ज़्यादा कभी नहीं. कन्फर्म करने से पहले यह दिखता है.
+How do I keep my files safe?|મારી ફાઇલો કેવી રીતે સુરક્ષિત રાખું?|अपनी फाइलें सुरक्षित कैसे रखें?
+Copy important files to another drive before the visit if you can, and sign out of banking and email.|શક્ય હોય તો વિઝિટ પહેલાં મહત્વની ફાઇલો બીજી ડ્રાઇવમાં કૉપી કરો, અને બેંકિંગ તથા ઇમેઇલમાંથી સાઇન આઉટ કરો.|हो सके तो विज़िट से पहले ज़रूरी फाइलें दूसरी ड्राइव में कॉपी करें, और बैंकिंग व ईमेल से साइन आउट करें.
+Run a repair shop? List it free.|રિપેર દુકાન ચલાવો છો? મફતમાં ઉમેરો.|रिपेयर दुकान चलाते हैं? मुफ्त में जोड़ें.
+Set your own prices and keep 100% of them. Customers pay QuickSeva's convenience fee separately.|ભાવ તમે નક્કી કરો અને 100% તમારી પાસે રાખો. QuickSeva ની સુવિધા ફી ગ્રાહક અલગથી ચૂકવે છે.|दाम आप तय करें और 100% अपने पास रखें. QuickSeva का सुविधा शुल्क ग्राहक अलग से देता है.
+Monthly IT plans for offices|ઑફિસ માટે માસિક IT પ્લાન|ऑफिस के लिए मासिक IT प्लान
+Starter|સ્ટાર્ટર|स्टार्टर
+Business|બિઝનેસ|बिज़नेस
+Enterprise|એન્ટરપ્રાઇઝ|एंटरप्राइज़
+{0} / month|{0} / મહિને|{0} / महीना
+Custom price|જરૂર મુજબ ભાવ|ज़रूरत के अनुसार दाम
+Up to 5 computers, 1 visit a month|5 કમ્પ્યુટર સુધી, મહિને 1 વિઝિટ|5 कंप्यूटर तक, महीने में 1 विज़िट
+Up to 15 computers and printers, 2 visits a month|15 કમ્પ્યુટર અને પ્રિન્ટર સુધી, મહિને 2 વિઝિટ|15 कंप्यूटर और प्रिंटर तक, महीने में 2 विज़िट
+Unlimited systems, on-site engineer options|અમર્યાદિત સિસ્ટમ, ઑફિસમાં એન્જિનિયરનો વિકલ્પ|असीमित सिस्टम, ऑफिस में इंजीनियर का विकल्प
+Get a quote|ભાવ પૂછો|कोटेशन लें
+This shop is not available|આ દુકાન ઉપલબ્ધ નથી|यह दुकान उपलब्ध नहीं है
+See all shops|બધી દુકાનો જુઓ|सभी दुकानें देखें
+All shops|બધી દુકાનો|सभी दुकानें
+Add|ઉમેરો|जोड़ें
+Add {0}|{0} ઉમેરો|{0} जोड़ें
+Add one {0}|એક {0} ઉમેરો|एक {0} जोड़ें
+Remove one {0}|એક {0} કાઢો|एक {0} हटाएं
+This shop has not added services yet.|આ દુકાને હજી સર્વિસ ઉમેરી નથી.|इस दुकान ने अभी सर्विस नहीं जोड़ी हैं.
+Your cart|તમારું કાર્ટ|आपका कार्ट
+Services|સર્વિસ|सर्विस
+Approved spare parts|મંજૂર કરેલા સ્પેરપાર્ટ|मंज़ूर किए गए स्पेयर पार्ट
+Convenience fee|સુવિધા ફી|सुविधा शुल्क
+Total|કુલ|कुल
+Choose a time|સમય પસંદ કરો|समय चुनें
+Add a service to see your full bill here.|આખું બિલ જોવા માટે સર્વિસ ઉમેરો.|पूरा बिल देखने के लिए सर्विस जोड़ें.
+Spare parts are quoted by the shop and added only if you approve them.|સ્પેરપાર્ટનો ભાવ દુકાન જણાવે છે અને તમે મંજૂર કરો તો જ ઉમેરાય છે.|स्पेयर पार्ट का दाम दुकान बताती है और आपकी मंज़ूरी पर ही जुड़ता है.
+{0} item|{0} સર્વિસ|{0} सर्विस
+{0} items|{0} સર્વિસ|{0} सर्विस
+Book now|હમણાં બુક કરો|अभी बुक करें
+Customer reviews|ગ્રાહકોના રિવ્યૂ|ग्राहकों के रिव्यू
+Could not load reviews. Please refresh.|રિવ્યૂ લોડ થયા નથી. પેજ રિફ્રેશ કરો.|रिव्यू लोड नहीं हुए. पेज रिफ्रेश करें.
+Loading reviews...|રિવ્યૂ લોડ થાય છે...|रिव्यू लोड हो रहे हैं...
+No written reviews yet.|હજી કોઈ લેખિત રિવ્યૂ નથી.|अभी कोई लिखित रिव्यू नहीं है.
+{0} out of 5 stars|5 માંથી {0} સ્ટાર|5 में से {0} स्टार
+Remove text|લખાણ કાઢો|टेक्स्ट हटाएं
+Start a new cart?|નવું કાર્ટ શરૂ કરવું છે?|नया कार्ट शुरू करें?
+Your cart has services from {0}. One booking can have one shop only.|તમારા કાર્ટમાં {0} ની સર્વિસ છે. એક બુકિંગમાં એક જ દુકાન હોઈ શકે.|आपके कार्ट में {0} की सर्विस हैं. एक बुकिंग में एक ही दुकान हो सकती है.
+Start new cart|નવું કાર્ટ શરૂ કરો|नया कार्ट शुरू करें
+Keep current cart|હાલનું કાર્ટ રાખો|मौजूदा कार्ट रखें
+Close|બંધ કરો|बंद करें
+Go back|પાછા જાઓ|वापस जाएं
+Book {0}|{0} બુક કરો|{0} बुक करें
+Your name|તમારું નામ|आपका नाम
+Mobile number|મોબાઇલ નંબર|मोबाइल नंबर
+Enter a 10-digit mobile number|10 અંકનો મોબાઇલ નંબર લખો|10 अंकों का मोबाइल नंबर लिखें
+Full address|પૂરું સરનામું|पूरा पता
+When|ક્યારે|कब
+Instant, about {0} min|તરત, લગભગ {0} મિનિટમાં|तुरंत, लगभग {0} मिनट में
+9 AM to 12 PM|સવારે 9 થી બપોરે 12|सुबह 9 से दोपहर 12
+12 to 4 PM|બપોરે 12 થી 4|दोपहर 12 से 4
+4 to 8 PM|સાંજે 4 થી 8|शाम 4 से 8
+UPI to the shop after the fix|રિપેર પછી દુકાનને UPI|रिपेयर के बाद दुकान को UPI
+Cash after the fix|રિપેર પછી રોકડ|रिपेयर के बाद नकद
+UPI after the fix|રિપેર પછી UPI|रिपेयर के बाद UPI
+UPI paid|UPI થી ચૂકવેલ|UPI से भुगतान हुआ
+Cash paid|રોકડ ચૂકવેલ|नकद भुगतान हुआ
+Confirm booking|બુકિંગ કન્ફર્મ કરો|बुकिंग कन्फर्म करें
+You are booked|તમારું બુકિંગ થઈ ગયું|आपकी बुकिंग हो गई
+Your booking number is|તમારો બુકિંગ નંબર|आपका बुकिंग नंबर
+. Here is what happens next:| છે. હવે આગળ શું થશે:| है. अब आगे क्या होगा:
+The shop accepts your booking.|દુકાન તમારું બુકિંગ સ્વીકારશે.|दुकान आपकी बुकिंग स्वीकार करेगी.
+Your OTP and the shop phone number appear here.|તમારો OTP અને દુકાનનો ફોન નંબર અહીં દેખાશે.|आपका OTP और दुकान का फोन नंबर यहां दिखेगा.
+You pay only after the fix.|તમે રિપેર પછી જ ચૂકવશો.|आप रिपेयर के बाद ही भुगतान करेंगे.
+See my booking|મારું બુકિંગ જુઓ|मेरी बुकिंग देखें
+My bookings|મારા બુકિંગ|मेरी बुकिंग
+Your shop|તમારી દુકાન|आपकी दुकान
+Log in or create an account to continue.|આગળ વધવા લૉગ ઇન કરો અથવા એકાઉન્ટ બનાવો.|आगे बढ़ने के लिए लॉग इन करें या अकाउंट बनाएं.
+You have no bookings yet.|તમારું હજી કોઈ બુકિંગ નથી.|आपकी अभी कोई बुकिंग नहीं है.
+Find a repair shop|રિપેર દુકાન શોધો|रिपेयर दुकान खोजें
+Waiting for shop|દુકાનની રાહ|दुकान का इंतज़ार
+Accepted|સ્વીકાર્યું|स्वीकार हुई
+On the way|રસ્તામાં|रास्ते में
+Repair in progress|રિપેર ચાલુ છે|रिपेयर जारी है
+Completed|પૂર્ણ|पूरी हुई
+Declined by shop|દુકાને ના પાડી|दुकान ने मना किया
+Cancelled|રદ થયું|रद्द हुई
+Booked|બુક થયું|बुक हुई
+Repair|રિપેર|रिपेयर
+Done|પૂર્ણ|पूरा
+The shop has your request. You can cancel free until the technician starts travelling.|દુકાનને તમારી વિનંતી મળી ગઈ છે. ટેકનિશિયન નીકળે ત્યાં સુધી તમે મફતમાં રદ કરી શકો છો.|दुकान को आपका अनुरोध मिल गया है. टेक्नीशियन के निकलने तक आप मुफ्त में रद्द कर सकते हैं.
+Good news, the shop has accepted. Copy your important files now if you can.|સારા સમાચાર, દુકાને સ્વીકારી લીધું છે. શક્ય હોય તો મહત્વની ફાઇલો હમણાં કૉપી કરી લો.|अच्छी खबर, दुकान ने स्वीकार कर लिया है. हो सके तो ज़रूरी फाइलें अभी कॉपी कर लें.
+Your technician is on the way. Keep the device and its charger ready.|ટેકનિશિયન રસ્તામાં છે. ડિવાઇસ અને ચાર્જર તૈયાર રાખો.|टेक्नीशियन रास्ते में है. डिवाइस और चार्जर तैयार रखें.
+Your repair is under way. Nothing is added to the bill unless you approve it.|રિપેર ચાલુ છે. તમારી મંજૂરી વગર બિલમાં કંઈ ઉમેરાશે નહીં.|रिपेयर जारी है. आपकी मंज़ूरी के बिना बिल में कुछ नहीं जुड़ेगा.
+All done. Thank you for booking with QuickSeva.|કામ પૂર્ણ. QuickSeva પર બુક કરવા બદલ આભાર.|काम पूरा. QuickSeva पर बुक करने के लिए धन्यवाद.
+Sorry, this shop could not take the job. You have nothing to pay, and another shop may be free.|માફ કરશો, આ દુકાન કામ લઈ શકી નથી. તમારે કંઈ ચૂકવવાનું નથી, અને બીજી દુકાન કદાચ મળી શકે.|माफ़ करें, यह दुकान काम नहीं ले सकी. आपको कुछ नहीं देना है, और दूसरी दुकान मिल सकती है.
+This booking is cancelled. You have nothing to pay.|આ બુકિંગ રદ થયું છે. તમારે કંઈ ચૂકવવાનું નથી.|यह बुकिंग रद्द हो गई है. आपको कुछ नहीं देना है.
+Give this OTP when the technician arrives|ટેકનિશિયન આવે ત્યારે આ OTP આપો|टेक्नीशियन के आने पर यह OTP बताएं
+Call shop|દુકાનને ફોન કરો|दुकान को फोन करें
+WhatsApp shop|દુકાનને WhatsApp કરો|दुकान को WhatsApp करें
+Spare part, needs your approval|સ્પેરપાર્ટ, તમારી મંજૂરી જોઈએ|स्पेयर पार्ट, आपकी मंज़ूरी चाहिए
+Spare part, approved|સ્પેરપાર્ટ, મંજૂર|स्पेयर पार्ट, मंज़ूर
+Spare part, declined|સ્પેરપાર્ટ, નામંજૂર|स्पेयर पार्ट, नामंज़ूर
+Approve|મંજૂર કરો|मंज़ूर करें
+Decline|ના પાડો|मना करें
+Accept|સ્વીકારો|स्वीकार करें
+Reject|નકારો|अस्वीकार करें
+Cancel booking|બુકિંગ રદ કરો|बुकिंग रद्द करें
+Rate and review|રેટિંગ અને રિવ્યૂ આપો|रेटिंग और रिव्यू दें
+You rated {0} ★|તમે {0} ★ આપ્યા|आपने {0} ★ दिए
+Book again|ફરી બુક કરો|फिर बुक करें
+Find another shop|બીજી દુકાન શોધો|दूसरी दुकान खोजें
+Rate {0}|{0} ને રેટિંગ આપો|{0} को रेटिंग दें
+Stars|સ્ટાર|स्टार
+Your review (optional)|તમારો રિવ્યૂ (મરજિયાત)|आपका रिव्यू (वैकल्पिक)
+How was the repair?|રિપેર કેવું રહ્યું?|रिपेयर कैसा रहा?
+Your review is public. Your name is not shown.|તમારો રિવ્યૂ બધાને દેખાશે. તમારું નામ દેખાશે નહીં.|आपका रिव्यू सबको दिखेगा. आपका नाम नहीं दिखेगा.
+Post review|રિવ્યૂ મૂકો|रिव्यू पोस्ट करें
+Log in to QuickSeva|QuickSeva માં લૉગ ઇન કરો|QuickSeva में लॉग इन करें
+Email|ઇમેઇલ|ईमेल
+Password|પાસવર્ડ|पासवर्ड
+Show password|પાસવર્ડ બતાવો|पासवर्ड दिखाएं
+Create account|એકાઉન્ટ બનાવો|अकाउंट बनाएं
+Forgot password?|પાસવર્ડ ભૂલી ગયા?|पासवर्ड भूल गए?
+New here? Enter your email and a password of 8 or more characters, then choose Create account.|નવા છો? ઇમેઇલ અને 8 કે વધુ અક્ષરનો પાસવર્ડ લખો, પછી એકાઉન્ટ બનાવો દબાવો.|नए हैं? ईमेल और 8 या ज़्यादा अक्षरों का पासवर्ड लिखें, फिर अकाउंट बनाएं दबाएं.
+Reset your password|પાસવર્ડ રીસેટ કરો|पासवर्ड रीसेट करें
+Enter your email and we will send you a link to set a new password.|ઇમેઇલ લખો, અમે નવો પાસવર્ડ સેટ કરવાની લિંક મોકલીશું.|ईमेल लिखें, हम नया पासवर्ड सेट करने का लिंक भेजेंगे.
+Send reset link|રીસેટ લિંક મોકલો|रीसेट लिंक भेजें
+Set a new password|નવો પાસવર્ડ સેટ કરો|नया पासवर्ड सेट करें
+New password|નવો પાસવર્ડ|नया पासवर्ड
+Use 8 or more characters.|8 કે વધુ અક્ષર વાપરો.|8 या ज़्यादा अक्षर रखें.
+Save password|પાસવર્ડ સેવ કરો|पासवर्ड सेव करें
+If this email has an account, a reset link is on its way.|આ ઇમેઇલનું એકાઉન્ટ હશે તો રીસેટ લિંક મોકલાઈ રહી છે.|इस ईमेल का अकाउंट होगा तो रीसेट लिंक भेजा जा रहा है.
+Password changed. You are logged in.|પાસવર્ડ બદલાઈ ગયો. તમે લૉગ ઇન છો.|पासवर्ड बदल गया. आप लॉग इन हैं.
+Email or password is not right. New here? Choose Create account.|ઇમેઇલ કે પાસવર્ડ ખોટો છે. નવા છો? એકાઉન્ટ બનાવો દબાવો.|ईमेल या पासवर्ड गलत है. नए हैं? अकाउंट बनाएं दबाएं.
+Please open the link in your email first, then log in.|પહેલાં ઇમેઇલમાં આવેલી લિંક ખોલો, પછી લૉગ ઇન કરો.|पहले ईमेल में आया लिंक खोलें, फिर लॉग इन करें.
+Check your email and open the link to finish.|ઇમેઇલ જુઓ અને પૂરું કરવા લિંક ખોલો.|ईमेल देखें और पूरा करने के लिए लिंक खोलें.
+This email link has expired or was already used. Please request a new one.|આ લિંકનો સમય પૂરો થયો છે અથવા તે વપરાઈ ગઈ છે. નવી લિંક મંગાવો.|इस लिंक का समय खत्म हो गया है या यह इस्तेमाल हो चुका है. नया लिंक मंगाएं.
+Could not connect. Please try again.|કનેક્ટ થયું નથી. ફરી પ્રયાસ કરો.|कनेक्ट नहीं हुआ. फिर कोशिश करें.
+Something went wrong. Please try again.|કંઈક ખોટું થયું. ફરી પ્રયાસ કરો.|कुछ गड़बड़ हुई. फिर कोशिश करें.
+User already registered|આ ઇમેઇલનું એકાઉન્ટ પહેલેથી છે|इस ईमेल का अकाउंट पहले से है
+Shop name|દુકાનનું નામ|दुकान का नाम
+Owner name|માલિકનું નામ|मालिक का नाम
+Area|વિસ્તાર|इलाका
+Usual arrival time (minutes)|પહોંચવાનો સામાન્ય સમય (મિનિટ)|पहुंचने का सामान्य समय (मिनट)
+Services you offer|તમે આપો છો તે સર્વિસ|आप जो सर्विस देते हैं
+Send for approval|મંજૂરી માટે મોકલો|मंज़ूरी के लिए भेजें
+List your repair shop free. You keep 100% of your prices.|તમારી રિપેર દુકાન મફતમાં ઉમેરો. તમારા ભાવના 100% તમારી પાસે રહે છે.|अपनी रिपेयर दुकान मुफ्त में जोड़ें. आपके दाम का 100% आपके पास रहता है.
+{0} plan quote|{0} પ્લાનનો ભાવ|{0} प्लान का कोटेशन
+Request quote|ભાવ મંગાવો|कोटेशन मंगाएं
+Waiting for admin approval|એડમિનની મંજૂરી બાકી છે|एडमिन की मंज़ूरी बाकी है
+This shop is blocked|આ દુકાન બ્લૉક છે|यह दुकान ब्लॉक है
+Customers cannot see it. Build your price list while you wait.|ગ્રાહકોને હજી દેખાતી નથી. ત્યાં સુધી ભાવપત્રક બનાવો.|ग्राहकों को अभी नहीं दिखती. तब तक दाम की सूची बनाएं.
+Customers cannot see it. The admin can unblock it.|ગ્રાહકોને દેખાતી નથી. એડમિન અનબ્લૉક કરી શકે છે.|ग्राहकों को नहीं दिखती. एडमिन अनब्लॉक कर सकता है.
+Shop is open and taking bookings|દુકાન ખુલ્લી છે અને બુકિંગ લે છે|दुकान खुली है और बुकिंग ले रही है
+{0} of 3 steps done. Finish these to get customers.|3 માંથી {0} પગલાં પૂર્ણ. ગ્રાહકો મેળવવા બાકીના પૂરા કરો.|3 में से {0} कदम पूरे. ग्राहक पाने के लिए बाकी पूरे करें.
+To do|બાકી|बाकी
+Add your shop details|દુકાનની વિગતો ઉમેરો|दुकान की जानकारी जोड़ें
+Add your services and prices|સર્વિસ અને ભાવ ઉમેરો|सर्विस और दाम जोड़ें
+Get approved by QuickSeva|QuickSeva ની મંજૂરી મેળવો|QuickSeva से मंज़ूरी पाएं
+Add services|સર્વિસ ઉમેરો|सर्विस जोड़ें
+Share your shop link|દુકાનની લિંક શેર કરો|दुकान का लिंक शेयर करें
+Your earnings|તમારી કમાણી|आपकी कमाई
+100% of your price|તમારા ભાવના 100%|आपके दाम का 100%
+Jobs completed|પૂર્ણ થયેલાં કામ|पूरे हुए काम
+Open jobs|ચાલુ કામ|चालू काम
+You owe QuickSeva|QuickSeva ને આપવાના|QuickSeva को देने हैं
+Convenience fees you collected|તમે લીધેલી સુવિધા ફી|आपने लिया सुविधा शुल्क
+Jobs|કામ|काम
+Price list|ભાવપત્રક|दाम की सूची
+Report|રિપોર્ટ|रिपोर्ट
+Reports|રિપોર્ટ|रिपोर्ट
+Keep this page open to get an alert for new bookings.|નવા બુકિંગની સૂચના માટે આ પેજ ખુલ્લું રાખો.|नई बुकिंग की सूचना के लिए यह पेज खुला रखें.
+Test sound|અવાજ તપાસો|आवाज़ जांचें
+This is the new booking sound|નવા બુકિંગનો અવાજ આવો છે|नई बुकिंग की आवाज़ ऐसी है
+No jobs yet. New bookings appear here.|હજી કોઈ કામ નથી. નવા બુકિંગ અહીં દેખાશે.|अभी कोई काम नहीं. नई बुकिंग यहां दिखेंगी.
+You earn|તમારી કમાણી|आपकी कमाई
+· Customer pays {0} by UPI to you|· ગ્રાહક તમને UPI થી {0} ચૂકવશે|· ग्राहक आपको UPI से {0} देगा
+· Customer pays {0} by cash to you|· ગ્રાહક તમને રોકડા {0} ચૂકવશે|· ग्राहक आपको नकद {0} देगा
+waiting for customer|ગ્રાહકની રાહ|ग्राहक का इंतज़ार
+approved|મંજૂર|मंज़ूर
+declined|નામંજૂર|नामंज़ूर
+Start travelling|નીકળો|रवाना हों
+Customer's OTP|ગ્રાહકનો OTP|ग्राहक का OTP
+Start repair|રિપેર શરૂ કરો|रिपेयर शुरू करें
+Spare part name|સ્પેરપાર્ટનું નામ|स्पेयर पार्ट का नाम
+Price ₹|ભાવ ₹|दाम ₹
+Part price|પાર્ટનો ભાવ|पार्ट का दाम
+Ask approval|મંજૂરી માંગો|मंज़ूरी मांगें
+Repair done, {0} paid|રિપેર પૂર્ણ, {0} મળ્યા|रिपेयर पूरा, {0} मिले
+Add a service|સર્વિસ ઉમેરો|सर्विस जोड़ें
+Service name|સર્વિસનું નામ|सर्विस का नाम
+For example, Virus removal|જેમ કે, વાયરસ દૂર કરવો|जैसे, वायरस हटाना
+Category|કેટેગરી|कैटेगरी
+Price (₹)|ભાવ (₹)|दाम (₹)
+Time (minutes)|સમય (મિનિટ)|समय (मिनट)
+Add service|સર્વિસ ઉમેરો|सर्विस जोड़ें
+Price of {0}|{0} નો ભાવ|{0} का दाम
+Remove|કાઢો|हटाएं
+Remove {0}|{0} કાઢો|{0} हटाएं
+Add your first service above.|ઉપર તમારી પહેલી સર્વિસ ઉમેરો.|ऊपर अपनी पहली सर्विस जोड़ें.
+Laptop check-up|લેપટોપ ચેક-અપ|लैपटॉप चेक-अप
+Keyboard replacement|કીબોર્ડ બદલવું|कीबोर्ड बदलना
+Battery replacement|બેટરી બદલવી|बैटरी बदलना
+Laptop screen replacement|લેપટોપ સ્ક્રીન બદલવી|लैपटॉप स्क्रीन बदलना
+Windows installation|Windows ઇન્સ્ટોલેશન|Windows इंस्टॉलेशन
+Virus removal|વાયરસ દૂર કરવો|वायरस हटाना
+Data recovery check-up|ડેટા રિકવરી ચેક-અપ|डेटा रिकवरी चेक-अप
+SSD installation|SSD ઇન્સ્ટોલેશન|SSD इंस्टॉलेशन
+RAM upgrade|RAM અપગ્રેડ|RAM अपग्रेड
+Printer setup|પ્રિન્ટર સેટઅપ|प्रिंटर सेटअप
+Wi-Fi router setup|Wi-Fi રાઉટર સેટઅપ|Wi-Fi राउटर सेटअप
+CCTV camera installation|CCTV કેમેરા ઇન્સ્ટોલેશન|CCTV कैमरा इंस्टॉलेशन
+{0} × {1}|{0} × {1}|{0} × {1}
+New booking {0}|નવું બુકિંગ {0}|नई बुकिंग {0}
+{0} new bookings|{0} નવા બુકિંગ|{0} नई बुकिंग
+View|જુઓ|देखें
+Dismiss|બંધ કરો|बंद करें
+Daily|રોજનું|रोज़ का
+Monthly|મહિનાનું|महीने का
+Download CSV|CSV ડાઉનલોડ કરો|CSV डाउनलोड करें
+Loading report...|રિપોર્ટ લોડ થાય છે...|रिपोर्ट लोड हो रही है...
+Could not load the report. Please refresh.|રિપોર્ટ લોડ થયો નથી. પેજ રિફ્રેશ કરો.|रिपोर्ट लोड नहीं हुई. पेज रिफ्रेश करें.
+No bookings yet. Your report appears after the first booking.|હજી કોઈ બુકિંગ નથી. પહેલા બુકિંગ પછી રિપોર્ટ દેખાશે.|अभी कोई बुकिंग नहीं. पहली बुकिंग के बाद रिपोर्ट दिखेगी.
+Date|તારીખ|तारीख
+Month|મહિનો|महीना
+Cancelled or declined|રદ કે નકારેલા|रद्द या अस्वीकार
+Shop sales|દુકાનનું વેચાણ|दुकान की बिक्री
+QuickSeva fees|QuickSeva ફી|QuickSeva शुल्क
+Grouped by the date of booking, in India time. Sales and fees count completed bookings only.|બુકિંગની તારીખ પ્રમાણે, ભારતીય સમયમાં. વેચાણ અને ફીમાં ફક્ત પૂર્ણ થયેલાં બુકિંગ ગણાય છે.|बुकिंग की तारीख के अनुसार, भारतीय समय में. बिक्री और शुल्क में सिर्फ पूरी हुई बुकिंग गिनी जाती हैं.
+This account is not an admin.|આ એકાઉન્ટ એડમિનનું નથી.|यह अकाउंट एडमिन का नहीं है.
+Shops waiting for approval|મંજૂરીની રાહ જોતી દુકાનો|मंज़ूरी का इंतज़ार करती दुकानें
+{0} services|{0} સર્વિસ|{0} सर्विस
+No shops are waiting.|કોઈ દુકાન બાકી નથી.|कोई दुकान बाकी नहीं है.
+How to charge|ફી કેવી રીતે લેવી|शुल्क कैसे लें
+Fixed amount per booking|દરેક બુકિંગ પર નક્કી રકમ|हर बुकिंग पर तय रकम
+Percentage of services, with a limit|સર્વિસની રકમના ટકા, મર્યાદા સાથે|सर्विस की रकम का प्रतिशत, सीमा के साथ
+Fixed amount (₹)|નક્કી રકમ (₹)|तय रकम (₹)
+Percentage (%)|ટકા (%)|प्रतिशत (%)
+Highest fee (₹)|વધુમાં વધુ ફી (₹)|अधिकतम शुल्क (₹)
+Save fee|ફી સેવ કરો|शुल्क सेव करें
+A ₹500 booking now earns you {0}. The new fee applies to new bookings only.|₹500 ના બુકિંગ પર હમણાં તમને {0} મળે છે. નવી ફી ફક્ત નવા બુકિંગ પર લાગુ થશે.|₹500 की बुकिंग पर अभी आपको {0} मिलते हैं. नया शुल्क सिर्फ नई बुकिंग पर लागू होगा.
+Office plan enquiries|ઑફિસ પ્લાનની પૂછપરછ|ऑफिस प्लान की पूछताछ
+Shop|દુકાન|दुकान
+Status|સ્થિતિ|स्थिति
+Balance|બાકી રકમ|बकाया
+Live|લાઇવ|लाइव
+Pending|બાકી|बाकी
+Blocked|બ્લૉક|ब्लॉक
+Collect {0}|{0} લેવાના|{0} लेने हैं
+Settled|ચૂકતે|चुकता
+Mark settled|ચૂકતે કરો|चुकता करें
+Block|બ્લૉક કરો|ब्लॉक करें
+Make live|લાઇવ કરો|लाइव करें
+Customers pay the shop directly, so you collect your convenience fees from each shop.|ગ્રાહક સીધા દુકાનને ચૂકવે છે, તેથી સુવિધા ફી તમારે દરેક દુકાન પાસેથી લેવાની રહેશે.|ग्राहक सीधे दुकान को भुगतान करता है, इसलिए सुविधा शुल्क आपको हर दुकान से लेना होगा.
+Booking|બુકિંગ|बुकिंग
+Shop gets|દુકાનને મળે|दुकान को मिले
+Your fee|તમારી ફી|आपका शुल्क
+Convenience fees earned|કમાયેલી સુવિધા ફી|कमाया सुविधा शुल्क
+From completed bookings|પૂર્ણ થયેલાં બુકિંગમાંથી|पूरी हुई बुकिंग से
+Total booking value|કુલ બુકિંગ રકમ|कुल बुकिंग रकम
+Completed bookings|પૂર્ણ થયેલાં બુકિંગ|पूरी हुई बुकिंग
+Live shops|લાઇવ દુકાનો|लाइव दुकानें
+Approvals & fee|મંજૂરી અને ફી|मंज़ूरी और शुल्क
+Shops & payouts|દુકાનો અને હિસાબ|दुकानें और हिसाब
+Cancel this booking?|આ બુકિંગ રદ કરવું છે?|यह बुकिंग रद्द करें?
+The shop will see that you cancelled. You have nothing to pay.|દુકાનને રદ થયાની ખબર પડશે. તમારે કંઈ ચૂકવવાનું નથી.|दुकान को रद्द होने का पता चलेगा. आपको कुछ नहीं देना है.
+Yes, cancel it|હા, રદ કરો|हां, रद्द करें
+Decline this booking?|આ બુકિંગને ના પાડવી છે?|इस बुकिंग को मना करें?
+The customer will need to choose another shop.|ગ્રાહકે બીજી દુકાન પસંદ કરવી પડશે.|ग्राहक को दूसरी दुकान चुननी होगी.
+Yes, decline it|હા, ના પાડો|हां, मना करें
+Remove this service?|આ સર્વિસ કાઢવી છે?|यह सर्विस हटाएं?
+Customers will no longer be able to book it.|ગ્રાહકો હવે તેને બુક કરી શકશે નહીં.|ग्राहक अब इसे बुक नहीं कर पाएंगे.
+Yes, remove it|હા, કાઢો|हां, हटाएं
+Mark fees as settled?|ફી ચૂકતે કરવી છે?|शुल्क चुकता करें?
+Do this only after {0} has paid you {1}.|{0} તમને {1} ચૂકવે પછી જ આ કરો.|{0} से {1} मिलने के बाद ही यह करें.
+Yes, I have been paid|હા, પૈસા મળી ગયા|हां, पैसे मिल गए
+Block {0}?|{0} ને બ્લૉક કરવી છે?|{0} को ब्लॉक करें?
+Customers will not see this shop until you make it live again.|તમે ફરી લાઇવ ન કરો ત્યાં સુધી ગ્રાહકોને આ દુકાન દેખાશે નહીં.|आप फिर लाइव न करें तब तक ग्राहकों को यह दुकान नहीं दिखेगी.
+Yes, block it|હા, બ્લૉક કરો|हां, ब्लॉक करें
+Removed from saved shops|સેવ કરેલી દુકાનોમાંથી કાઢી|सेव की हुई दुकानों से हटाई गई
+Saved. This shop now shows first among open shops.|સેવ થઈ. ખુલ્લી દુકાનોમાં આ દુકાન હવે પહેલાં દેખાશે.|सेव हो गई. खुली दुकानों में यह दुकान अब पहले दिखेगी.
+Shop link copied|દુકાનની લિંક કૉપી થઈ|दुकान का लिंक कॉपी हुआ
+This shop is not available now|આ દુકાન હમણાં ઉપલબ્ધ નથી|यह दुकान अभी उपलब्ध नहीं है
+This shop is closed now. Please try again later.|આ દુકાન હમણાં બંધ છે. પછી ફરી પ્રયાસ કરો.|यह दुकान अभी बंद है. बाद में फिर कोशिश करें.
+Those services have changed. Please choose again.|આ સર્વિસ બદલાઈ ગઈ છે. ફરી પસંદ કરો.|ये सर्विस बदल गई हैं. फिर से चुनें.
+Review text removed|રિવ્યૂનું લખાણ કાઢ્યું|रिव्यू का टेक्स्ट हटाया गया
+Thanks for your review|તમારા રિવ્યૂ બદલ આભાર|आपके रिव्यू के लिए धन्यवाद
+Service added|સર્વિસ ઉમેરાઈ|सर्विस जुड़ गई
+Service removed|સર્વિસ કાઢી|सर्विस हट गई
+Price saved|ભાવ સેવ થયો|दाम सेव हो गया
+Fee saved|ફી સેવ થઈ|शुल्क सेव हो गया
+Shop is live|દુકાન લાઇવ છે|दुकान लाइव है
+Shop is blocked|દુકાન બ્લૉક છે|दुकान ब्लॉक है
+Shop is open|દુકાન ખુલ્લી છે|दुकान खुली है
+Shop is closed|દુકાન બંધ છે|दुकान बंद है
+Marked as settled|ચૂકતે થઈ ગયું|चुकता हो गया
+Sent to customer for approval|મંજૂરી માટે ગ્રાહકને મોકલ્યું|मंज़ूरी के लिए ग्राहक को भेजा गया
+Request sent. We will contact you.|વિનંતી મોકલાઈ. અમે તમારો સંપર્ક કરીશું.|अनुरोध भेजा गया. हम आपसे संपर्क करेंगे.
+Choose at least one service|ઓછામાં ઓછી એક સર્વિસ પસંદ કરો|कम से कम एक सर्विस चुनें
+Sent for approval. Add your prices now.|મંજૂરી માટે મોકલ્યું. હવે ભાવ ઉમેરો.|मंज़ूरी के लिए भेजा गया. अब दाम जोड़ें.
+Wrong OTP. Ask the customer again.|OTP ખોટો છે. ગ્રાહકને ફરી પૂછો.|OTP गलत है. ग्राहक से फिर पूछें.
+Too many wrong tries. Wait 10 minutes.|ઘણી વાર ખોટો OTP નાખ્યો. 10 મિનિટ રાહ જુઓ.|कई बार गलत OTP डाला. 10 मिनट रुकें.
+This step is not allowed|આ પગલું હમણાં શક્ય નથી|यह कदम अभी नहीं हो सकता
+Booking not found|બુકિંગ મળ્યું નથી|बुकिंग नहीं मिली
+The customer has not answered about a spare part yet|ગ્રાહકે સ્પેરપાર્ટ વિશે હજી જવાબ આપ્યો નથી|ग्राहक ने स्पेयर पार्ट के बारे में अभी जवाब नहीं दिया
+Please log in first|પહેલાં લૉગ ઇન કરો|पहले लॉग इन करें
+This shop has just closed|આ દુકાન હમણાં જ બંધ થઈ|यह दुकान अभी बंद हुई है
+You already have 5 open bookings|તમારા 5 બુકિંગ પહેલેથી ચાલુ છે|आपकी 5 बुकिंग पहले से चालू हैं
+Check the quantities in your cart|કાર્ટમાં સંખ્યા તપાસો|कार्ट में संख्या जांचें
+Some services are no longer available. Please refresh your cart|કેટલીક સર્વિસ હવે ઉપલબ્ધ નથી. કાર્ટ રિફ્રેશ કરો|कुछ सर्विस अब उपलब्ध नहीं हैं. कार्ट रिफ्रेश करें
+Prices have changed. Please check the new total|ભાવ બદલાયા છે. નવી કુલ રકમ તપાસો|दाम बदल गए हैं. नई कुल रकम जांचें
+This login already has a shop|આ લૉગ ઇનની દુકાન પહેલેથી છે|इस लॉग इन की दुकान पहले से है
