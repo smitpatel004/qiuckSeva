@@ -1,0 +1,207 @@
+Phase 1 changes to the page. Each block: the exact text to find, then its replacement.
+
+1. New status labels
+@@@ FIND
+cancelled:['Cancelled','bad']};
+@@@ REPLACE
+cancelled:['Cancelled','bad'],waiting:['Waiting for a part','warn'],expired:['No reply from shop','bad'],shop_cancelled:["Shop can't come",'bad'],noshow_shop:['Technician did not come','bad'],noshow_customer:['Customer not available','bad'],unfixable:['Not fixable','warn']};
+const END={cancelled:'Travel fee',noshow_customer:'Travel fee',unfixable:'Diagnosis fee',rejected:1,expired:1,shop_cancelled:1,noshow_shop:1};
+const late=o=>Date.parse(o.slot_at||o.created_at)+(S.fee.noshow_mins||30)*6e4;
+const why=o=>o.reason&&(o.st==='waiting'||END[o.st])?`<p class="note"><b>Shop's note:</b> <span translate="no">${E(o.reason)}</span></p>`:'';
+const endBill=o=>o.outcome_fee?`<div class="bill"><div class="tot"><span>${END[o.st]}</span><span>${R(o.outcome_fee)}</span></div></div><p class="m">Pay this to the shop by ${o.pay==='upi'?'UPI':'cash'}. Nothing else is charged.</p>`:'<p class="m">You have nothing to pay.</p>';
+@@@ END
+
+2. A paused repair shows on the "Repair" step
+@@@ FIND
+const order=o=>{const v=V(o.vid),k=FL.indexOf(o.st);
+@@@ REPLACE
+const order=o=>{const v=V(o.vid),k=FL.indexOf(o.st==='waiting'?'started':o.st);
+@@@ END
+
+3. Customer can cancel while the technician travels, and report a technician who did not come
+@@@ FIND
+${['placed','accepted'].includes(o.st)?`<button class="b d" data-a="st" data-v="${o.id}" data-s="cancelled">Cancel booking</button>`:''}
+@@@ REPLACE
+${['placed','accepted','onway'].includes(o.st)?`<button class="b d" data-a="st" data-v="${o.id}" data-s="cancelled">Cancel booking</button>`:''}${['accepted','onway'].includes(o.st)&&Date.now()>=late(o)?`<button class="b d" data-a="st" data-v="${o.id}" data-s="noshow_shop">Technician did not come</button>`:''}
+@@@ END
+
+4. Reviews after a Not fixable visit too
+@@@ FIND
+o.st==='done'&&!o.rated?
+@@@ REPLACE
+['done','unfixable'].includes(o.st)&&!o.rated?
+@@@ END
+
+5. Ended bookings show only what is due, plus the shop's note
+@@@ FIND
+${bill(o.sub,o.fee,parts(o))}<p class="m">${o.pay==='upi'?'UPI':'Cash'} ${o.st==='done'?'paid':'after the fix'}</p>
+@@@ REPLACE
+${why(o)}${END[o.st]?endBill(o):bill(o.sub,o.fee,parts(o))+`<p class="m">${o.pay==='upi'?'UPI':'Cash'} ${o.st==='done'?'paid':'after the fix'}</p>`}
+@@@ END
+
+6. Status messages for the new states
+@@@ FIND
+cancelled:'This booking is cancelled. You have nothing to pay.'};
+@@@ REPLACE
+cancelled:'This booking is cancelled.',waiting:'The repair is paused while the shop gets a part. Nothing is added to the bill unless you approve it.',expired:'The shop did not reply in time. You have nothing to pay. Please choose another shop.',shop_cancelled:'Sorry, the shop cannot come. You have nothing to pay, and another shop may be free.',noshow_shop:'We have recorded that the technician did not come. You have nothing to pay.',noshow_customer:'The technician could not reach you at the address.',unfixable:'The shop could not fix this device. You pay only the diagnosis fee.'};
+@@@ END
+
+7. "Find another shop" after every early ending
+@@@ FIND
+['rejected','cancelled'].includes(o.st)?'<a class="b o" href="#home">Find another shop</a>'
+@@@ REPLACE
+['rejected','cancelled','expired','shop_cancelled','noshow_shop','noshow_customer','unfixable'].includes(o.st)?'<a class="b o" href="#home">Find another shop</a>'
+@@@ END
+
+8. Cancelling after travel starts warns about the travel fee
+@@@ FIND
+'The shop will see that you cancelled. You have nothing to pay.'
+@@@ REPLACE
+(O(d.v)?.st==='onway'&&S.fee.travel_fee?'The technician is already on the way, so a travel fee of '+R(S.fee.travel_fee)+' is due to the shop.':'The shop will see that you cancelled. You have nothing to pay.')
+@@@ END
+
+9. Questions before the no-show buttons
+@@@ FIND
+const ASK=d=>
+@@@ REPLACE
+const ASK=d=>d.a==='st'&&d.s==='noshow_shop'?['Mark that the technician did not come?','This booking will close and the shop gets a strike. You have nothing to pay.','Yes, mark it']:d.a==='st'&&d.s==='noshow_customer'?['Mark the customer as not available?','Do this only after waiting 15 minutes and calling twice. The customer pays the travel fee'+(S.fee.travel_fee?' of '+R(S.fee.travel_fee)+'.':'.'),'Yes, mark it']:
+@@@ END
+
+10. Shop: can't come, before travelling
+@@@ FIND
+data-s="onway">Start travelling</button></div>`
+@@@ REPLACE
+data-s="onway">Start travelling</button><button class="b d" data-a="why" data-v="${o.id}" data-s="shop_cancelled">Can't come</button></div>`
+@@@ END
+
+11. Shop: customer not available, or can't come, while travelling
+@@@ FIND
+<button class="b p">Start repair</button></form>`
+@@@ REPLACE
+<button class="b p">Start repair</button></form><div class="r"><button class="b" data-a="st" data-v="${o.id}" data-s="noshow_customer">Customer not available</button><button class="b d" data-a="why" data-v="${o.id}" data-s="shop_cancelled">Can't come</button></div>`
+@@@ END
+
+12. Shop: waiting for a part, not fixable, resume, and the note
+@@@ FIND
+paid</button></div>`:''}</div>`};
+@@@ REPLACE
+paid</button></div><div class="r"><button class="b" data-a="why" data-v="${o.id}" data-s="waiting">Waiting for a part</button><button class="b d" data-a="why" data-v="${o.id}" data-s="unfixable">Not fixable</button></div>`:o.st==='waiting'?`<form class="r" data-f="part" data-v="${o.id}"><input name="name" id="pn-${o.id}" required placeholder="Spare part name" aria-label="Spare part name" style="flex:2 1 180px;width:auto"><input name="price" id="pp-${o.id}" type="number" min="1" required placeholder="Price ₹" aria-label="Part price" style="flex:1 1 100px;width:auto"><button class="b o">Ask approval</button></form><div class="r"><button class="b p" data-a="st" data-v="${o.id}" data-s="started">Resume repair</button><button class="b d" data-a="why" data-v="${o.id}" data-s="unfixable">Not fixable</button></div>`:''}${why(o)}</div>`};
+const WHY={shop_cancelled:["Can't come to this booking?",'Reason for the customer','The customer is told at once. This counts as a strike for your shop.','Cancel the visit'],waiting:['Waiting for a part','Which part, and when will it arrive?','The customer sees this note. Add the part and its price below so they can approve it.','Pause the repair'],unfixable:['Not fixable','Why can it not be fixed?','The booking ends. The customer pays only the diagnosis fee.','End as not fixable']};
+const openWhy=d=>{const w=WHY[d.s];open(`<form class="g" data-f="why" data-v="${E(d.v)}" data-s="${E(d.s)}"><div class="r sb"><h2>${w[0]}</h2>${X}</div><label>${w[1]}<textarea id="wy" name="reason" required minlength="5" maxlength="300" rows="3"></textarea></label><p class="m">${w[2]}</p>${d.s==='unfixable'?`<p class="m">Diagnosis fee: ${R(S.fee.diag_fee||0)}</p>`:''}<button class="b ${d.s==='waiting'?'p':'d'}">${w[3]}</button></form>`)};
+@@@ END
+
+13. Shop: what to collect on an ended booking
+@@@ FIND
+<p>You earn <b>${R(o.sub+parts(o))}</b> · Customer pays ${R(total(o))} by ${o.pay==='upi'?'UPI to you':'cash to you'}</p>
+@@@ REPLACE
+${END[o.st]?`<p>${END[o.st]===1||!o.outcome_fee?'Nothing to collect':END[o.st]+': '+R(o.outcome_fee)}</p>`:`<p>You earn <b>${R(o.sub+parts(o))}</b> · Customer pays ${R(total(o))} by ${o.pay==='upi'?'UPI to you':'cash to you'}</p>`}
+@@@ END
+
+14. Paused repairs count as open jobs
+@@@ FIND
+FL.slice(0,4).includes(o.st)
+@@@ REPLACE
+[...FL.slice(0,4),'waiting'].includes(o.st)
+@@@ END
+
+15. Reason form actions
+@@@ FIND
+const A={cat:d=>{sym=-1;
+@@@ REPLACE
+const A={why:openWhy,cat:d=>{sym=-1;
+@@@ END
+
+16. Reason form and visit rules form submit
+@@@ FIND
+const FM={
+@@@ REPLACE
+const FM={why:async(f,d)=>{if(await rpc('order_action',{p_order:O(d.v).k,p_to:d.s,p_reason:f.get('reason')},d.v+': '+ST[d.s][0]))dlg.close()},
+ rules:f=>rpc('admin_rules',{p_diag:+f.get('diag'),p_travel:+f.get('travel'),p_accept:+f.get('accept'),p_noshow:+f.get('noshow')},'Rules saved'),
+@@@ END
+
+17. Each time slot carries its start time
+@@@ FIND
+map(t=>`<option>${d}, ${t}</option>`)
+@@@ REPLACE
+map(t=>`<option data-at="${at(i,t)}">${d}, ${t}</option>`)
+@@@ END
+
+18. Start times and full slots
+@@@ FIND
+const checkout=
+@@@ REPLACE
+const SH={'9 AM to 12 PM':9,'12 to 4 PM':12,'4 to 8 PM':16},at=(i,t)=>{const x=new Date();x.setDate(x.getDate()+i);x.setHours(SH[t],0,0,0);return x.toISOString()};
+const markFull=v=>get(db.rpc('slot_load',{p_vendor:+v.id})).then(a=>{const n=Object.fromEntries(a.map(x=>[x.slot,x.n])),s=$('#bs');if(!s)return;[...s.options].forEach(o=>{const k=o.value.startsWith('Instant')?'Instant':o.value;if((n[k]||0)>=(v.slot_cap||2)){if(!o.hasAttribute('value'))o.setAttribute('value',o.value);o.disabled=true;o.textContent+=' · '+(window.QL||(x=>x))('Full')}});if(s.selectedOptions[0]?.disabled){const f=[...s.options].find(o=>!o.disabled);if(f)s.value=f.value}}).catch(()=>{});
+const rules=()=>{const d=S.fee.diag_fee||0,t=S.fee.travel_fee||0;return `<p class="m f">${d?'Diagnosis fee if it cannot be fixed: '+R(d):'No charge if it cannot be fixed.'}</p>${t?`<p class="m f">Travel fee if you cancel after the technician leaves: ${R(t)}</p>`:''}`};
+const checkout=
+@@@ END
+
+19. Check slots when the booking form opens
+@@@ FIND
+Confirm booking</button></form>`)};
+@@@ REPLACE
+Confirm booking</button></form>`);markFull(v)};
+@@@ END
+
+20. Fees shown before booking
+@@@ FIND
+<div class="f">${bill(s,feeOf(s))}</div>
+@@@ REPLACE
+<div class="f">${bill(s,feeOf(s))}</div>${rules()}
+@@@ END
+
+21. Send the slot start time
+@@@ FIND
+p_slot:f.get('slot'),
+@@@ REPLACE
+p_slot:f.get('slot'),p_slot_at:$('#bs')?.selectedOptions[0]?.dataset.at||null,
+@@@ END
+
+22. Shop sets how many jobs it takes per slot
+@@@ FIND
+Shop is open and taking bookings</label>
+@@@ REPLACE
+Shop is open and taking bookings</label><label class="card r" style="padding:8px 18px">Jobs you can take in one time slot<input type="number" id="vcap" min="1" max="20" value="${v.slot_cap||2}" style="width:90px"></label>
+@@@ END
+
+23. Save the slot limit
+@@@ FIND
+if(t.id==='showpw')
+@@@ REPLACE
+if(t.id==='vcap'){if(+t.value>=1&&+t.value<=20)run(db.from('vendors').update({slot_cap:+t.value}).eq('id',S.me),'Slot limit saved');else t.value=V(S.me).slot_cap}else if(t.id==='showpw')
+@@@ END
+
+24. Shop sees its strikes
+@@@ FIND
+<p class="m">${E(v.area)} · ${rate(v)}</p>
+@@@ REPLACE
+<p class="m">${E(v.area)} · ${rate(v)}${v.strikes?' · Strikes: '+v.strikes:''}</p>
+@@@ END
+
+25. Admin visit rules
+@@@ FIND
+The new fee applies to new bookings only.</p></form>
+@@@ REPLACE
+The new fee applies to new bookings only.</p></form><form class="card g form" data-f="rules"><h3 class="f">Visit rules</h3><label>Diagnosis fee if not fixable (₹)<input id="rd" name="diag" type="number" min="0" max="10000" value="${S.fee.diag_fee??0}" required></label><label>Travel fee if cancelled late (₹)<input id="rt" name="travel" type="number" min="0" max="10000" value="${S.fee.travel_fee??0}" required></label><label>Minutes a shop has to accept<input id="ra" name="accept" type="number" min="5" max="240" value="${S.fee.accept_mins??15}" required></label><label>Minutes late before a no-show<input id="rn" name="noshow" type="number" min="10" max="240" value="${S.fee.noshow_mins??30}" required></label><div style="align-self:end"><button class="b p">Save rules</button></div><p class="m f">Customers see these fees before they book. Bookings a shop does not accept in time expire on their own.</p></form>
+@@@ END
+
+26. Admin sees strikes per shop
+@@@ FIND
+<th>Balance</th>
+@@@ REPLACE
+<th>Strikes</th><th>Balance</th>
+@@@ END
+
+27. Strike count cell
+@@@ FIND
+<td>${b?'Collect '+R(b):'Settled'}</td>
+@@@ REPLACE
+<td>${v.strikes||0}</td><td>${b?'Collect '+R(b):'Settled'}</td>
+@@@ END
+
+28. Shops with strikes move down the list
+@@@ FIND
+(fav.includes(y.id)-fav.includes(x.id))||
+@@@ REPLACE
+(fav.includes(y.id)-fav.includes(x.id))||(Math.min(x.strikes||0,3)-Math.min(y.strikes||0,3))||
+@@@ END
