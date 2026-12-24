@@ -8,7 +8,7 @@ Live site: https://quickseva-nu.vercel.app/
 | Part | Where |
 | --- | --- |
 | Web page | One static `index.html`, built by `build.js` and hosted on Vercel |
-| Backend | Supabase (Mumbai): Postgres, Auth, row-level security and database functions |
+| Backend | Supabase project `quickseva` in the Smit Patel organization (Mumbai, ref `vrorsicwgfidyeghlmlf`): Postgres, Auth, row-level security and database functions |
 | Database schema | `supabase/schema.sql` |
 
 The browser talks to Supabase directly. Every price check and booking step runs in a

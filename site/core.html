@@ -72,7 +72,7 @@ const ic=k=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${P[
 const COL=['#2f5bff','#0b7a6b','#a33a12','#6a35b8','#b0265e','#22577a'];
 const KEY='quickseva-cart',DAY=864e5;
 const linkErr=new URLSearchParams(location.hash.slice(1)).has('error_description'),TITLE=document.title;
-const db=supabase.createClient('https://mhgrgbunndyagraqqlvp.supabase.co','sb_publishable_TY8FADMGo3STGC8QaWDcmA_pk1DnA-X');
+const db=supabase.createClient('https://vrorsicwgfidyeghlmlf.supabase.co','sb_publishable_uaqlSgIAYKBUSENFqnndBQ_YFFSqI0F');
 let U=null,after=null,busy=false,last='',ready=false;
 let S={vendors:[],orders:[],leads:[],fee:{type:'flat',flat:0,pct:0,max:0},cart:{vid:null,q:{}},area:'',me:null,admin:false};
 try{const c=JSON.parse(localStorage.getItem(KEY));if(c?.cart)S.cart=c.cart;if(c?.area)S.area=c.area}catch{}
