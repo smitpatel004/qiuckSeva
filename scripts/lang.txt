@@ -400,3 +400,64 @@ Check the quantities in your cart|કાર્ટમાં સંખ્યા �
 Some services are no longer available. Please refresh your cart|કેટલીક સર્વિસ હવે ઉપલબ્ધ નથી. કાર્ટ રિફ્રેશ કરો|कुछ सर्विस अब उपलब्ध नहीं हैं. कार्ट रिफ्रेश करें
 Prices have changed. Please check the new total|ભાવ બદલાયા છે. નવી કુલ રકમ તપાસો|दाम बदल गए हैं. नई कुल रकम जांचें
 This login already has a shop|આ લૉગ ઇનની દુકાન પહેલેથી છે|इस लॉग इन की दुकान पहले से है
+Waiting for a part|પાર્ટની રાહ|पार्ट का इंतज़ार
+No reply from shop|દુકાને જવાબ ન આપ્યો|दुकान ने जवाब नहीं दिया
+Shop can't come|દુકાન આવી શકશે નહીં|दुकान नहीं आ पाएगी
+Technician did not come|ટેકનિશિયન આવ્યા નહીં|टेक्नीशियन नहीं आए
+Customer not available|ગ્રાહક હાજર નથી|ग्राहक मौजूद नहीं
+Not fixable|રિપેર શક્ય નથી|रिपेयर संभव नहीं
+Travel fee|મુસાફરી ફી|यात्रा शुल्क
+Diagnosis fee|તપાસ ફી|जांच शुल्क
+Shop's note:|દુકાનની નોંધ:|दुकान का नोट:
+Pay this to the shop by {0}. Nothing else is charged.|આ રકમ દુકાનને {0} થી ચૂકવો. બીજું કંઈ લેવાશે નહીં.|यह रकम दुकान को {0} से दें. और कुछ नहीं लिया जाएगा.
+cash|રોકડ|नकद
+You have nothing to pay.|તમારે કંઈ ચૂકવવાનું નથી.|आपको कुछ नहीं देना है.
+This booking is cancelled.|આ બુકિંગ રદ થયું છે.|यह बुकिंग रद्द हो गई है.
+The repair is paused while the shop gets a part. Nothing is added to the bill unless you approve it.|દુકાન પાર્ટ મંગાવે ત્યાં સુધી રિપેર થોભાવ્યું છે. તમારી મંજૂરી વગર બિલમાં કંઈ ઉમેરાશે નહીં.|दुकान पार्ट मंगा रही है, तब तक रिपेयर रुका है. आपकी मंज़ूरी के बिना बिल में कुछ नहीं जुड़ेगा.
+The shop did not reply in time. You have nothing to pay. Please choose another shop.|દુકાને સમયસર જવાબ ન આપ્યો. તમારે કંઈ ચૂકવવાનું નથી. બીજી દુકાન પસંદ કરો.|दुकान ने समय पर जवाब नहीं दिया. आपको कुछ नहीं देना है. दूसरी दुकान चुनें.
+Sorry, the shop cannot come. You have nothing to pay, and another shop may be free.|માફ કરશો, દુકાન આવી શકશે નહીં. તમારે કંઈ ચૂકવવાનું નથી, અને બીજી દુકાન કદાચ મળી શકે.|माफ़ करें, दुकान नहीं आ पाएगी. आपको कुछ नहीं देना है, और दूसरी दुकान मिल सकती है.
+We have recorded that the technician did not come. You have nothing to pay.|ટેકનિશિયન આવ્યા નહીં તેની નોંધ લેવાઈ છે. તમારે કંઈ ચૂકવવાનું નથી.|टेक्नीशियन नहीं आए, यह दर्ज कर लिया गया है. आपको कुछ नहीं देना है.
+The technician could not reach you at the address.|ટેકનિશિયન તમને સરનામે મળી શક્યા નહીં.|टेक्नीशियन आपसे पते पर नहीं मिल पाए.
+The shop could not fix this device. You pay only the diagnosis fee.|દુકાન આ ડિવાઇસ રિપેર કરી શકી નહીં. તમે ફક્ત તપાસ ફી ચૂકવો છો.|दुकान यह डिवाइस ठीक नहीं कर पाई. आप सिर्फ़ जांच शुल्क देंगे.
+The technician is already on the way, so a travel fee of {0} is due to the shop.|ટેકનિશિયન નીકળી ગયા છે, તેથી દુકાનને {0} મુસાફરી ફી ચૂકવવાની રહેશે.|टेक्नीशियन निकल चुके हैं, इसलिए दुकान को {0} यात्रा शुल्क देना होगा.
+Mark that the technician did not come?|ટેકનિશિયન આવ્યા નહીં તેમ નોંધવું છે?|दर्ज करें कि टेक्नीशियन नहीं आए?
+This booking will close and the shop gets a strike. You have nothing to pay.|આ બુકિંગ બંધ થશે અને દુકાનને સ્ટ્રાઇક મળશે. તમારે કંઈ ચૂકવવાનું નથી.|यह बुकिंग बंद होगी और दुकान को स्ट्राइक मिलेगी. आपको कुछ नहीं देना है.
+Yes, mark it|હા, નોંધો|हां, दर्ज करें
+Mark the customer as not available?|ગ્રાહક હાજર નથી તેમ નોંધવું છે?|ग्राहक को मौजूद नहीं दर्ज करें?
+Do this only after waiting 15 minutes and calling twice. The customer pays the travel fee of {0}.|15 મિનિટ રાહ જોઈ બે વાર ફોન કર્યા પછી જ આ કરો. ગ્રાહક {0} મુસાફરી ફી ચૂકવશે.|15 मिनट रुककर दो बार फ़ोन करने के बाद ही यह करें. ग्राहक {0} यात्रा शुल्क देगा.
+Do this only after waiting 15 minutes and calling twice. The customer pays the travel fee.|15 મિનિટ રાહ જોઈ બે વાર ફોન કર્યા પછી જ આ કરો. ગ્રાહક મુસાફરી ફી ચૂકવશે.|15 मिनट रुककर दो बार फ़ोन करने के बाद ही यह करें. ग्राहक यात्रा शुल्क देगा.
+Can't come|આવી શકીશ નહીં|नहीं आ पाएंगे
+Resume repair|રિપેર ફરી શરૂ કરો|रिपेयर फिर शुरू करें
+Can't come to this booking?|આ બુકિંગ પર આવી શકશો નહીં?|इस बुकिंग पर नहीं आ पाएंगे?
+Reason for the customer|ગ્રાહક માટે કારણ|ग्राहक के लिए कारण
+The customer is told at once. This counts as a strike for your shop.|ગ્રાહકને તરત જાણ થશે. આ તમારી દુકાન માટે સ્ટ્રાઇક ગણાશે.|ग्राहक को तुरंत बताया जाएगा. यह आपकी दुकान के लिए स्ट्राइक गिनी जाएगी.
+Cancel the visit|વિઝિટ રદ કરો|विज़िट रद्द करें
+Which part, and when will it arrive?|કયો પાર્ટ, અને ક્યારે આવશે?|कौन सा पार्ट, और कब आएगा?
+The customer sees this note. Add the part and its price below so they can approve it.|ગ્રાહક આ નોંધ જોશે. નીચે પાર્ટ અને તેનો ભાવ ઉમેરો જેથી તેઓ મંજૂર કરી શકે.|ग्राहक यह नोट देखेगा. नीचे पार्ट और उसका दाम जोड़ें ताकि वे मंज़ूरी दे सकें.
+Pause the repair|રિપેર થોભાવો|रिपेयर रोकें
+Why can it not be fixed?|કેમ રિપેર શક્ય નથી?|ठीक क्यों नहीं हो सकता?
+The booking ends. The customer pays only the diagnosis fee.|બુકિંગ પૂરું થશે. ગ્રાહક ફક્ત તપાસ ફી ચૂકવશે.|बुकिंग खत्म होगी. ग्राहक सिर्फ़ जांच शुल्क देगा.
+End as not fixable|રિપેર શક્ય નથી તરીકે બંધ કરો|रिपेयर संभव नहीं मानकर बंद करें
+Nothing to collect|કંઈ લેવાનું નથી|कुछ नहीं लेना है
+Full|ભરાઈ ગયું|भर गया
+Diagnosis fee if it cannot be fixed|રિપેર ન થાય તો તપાસ ફી|ठीक न हो तो जांच शुल्क
+No charge if it cannot be fixed.|રિપેર ન થાય તો કોઈ ચાર્જ નહીં.|ठीक न हो तो कोई शुल्क नहीं.
+Travel fee if you cancel after the technician leaves|ટેકનિશિયન નીકળ્યા પછી રદ કરો તો મુસાફરી ફી|टेक्नीशियन के निकलने के बाद रद्द करें तो यात्रा शुल्क
+Jobs you can take in one time slot|એક સમય સ્લોટમાં તમે લઈ શકો તેટલાં કામ|एक टाइम स्लॉट में आप जितने काम ले सकते हैं
+Slot limit saved|સ્લોટ મર્યાદા સેવ થઈ|स्लॉट सीमा सेव हो गई
+Strikes|સ્ટ્રાઇક|स्ट्राइक
+Visit rules|વિઝિટના નિયમો|विज़िट के नियम
+Diagnosis fee if not fixable (₹)|રિપેર ન થાય તો તપાસ ફી (₹)|ठीक न हो तो जांच शुल्क (₹)
+Travel fee if cancelled late (₹)|મોડું રદ કરે તો મુસાફરી ફી (₹)|देर से रद्द करने पर यात्रा शुल्क (₹)
+Minutes a shop has to accept|દુકાને સ્વીકારવા માટેની મિનિટ|दुकान को स्वीकार करने के लिए मिनट
+Minutes late before a no-show|નો-શો ગણતાં પહેલાં મોડું (મિનિટ)|नो-शो मानने से पहले देरी (मिनट)
+Save rules|નિયમો સેવ કરો|नियम सेव करें
+Customers see these fees before they book. Bookings a shop does not accept in time expire on their own.|ગ્રાહકો બુક કરતાં પહેલાં આ ફી જુએ છે. દુકાન સમયસર ન સ્વીકારે તે બુકિંગ આપોઆપ પૂરાં થાય છે.|ग्राहक बुक करने से पहले ये शुल्क देखते हैं. जो बुकिंग दुकान समय पर स्वीकार न करे, वह अपने आप खत्म हो जाती है.
+Rules saved|નિયમો સેવ થયા|नियम सेव हो गए
+You can mark this {0} minutes after the visit time|વિઝિટના સમયથી {0} મિનિટ પછી તમે આ નોંધી શકો છો|विज़िट के समय से {0} मिनट बाद आप यह दर्ज कर सकते हैं
+You can mark this 15 minutes after you started travelling|નીકળ્યાની 15 મિનિટ પછી તમે આ નોંધી શકો છો|निकलने के 15 मिनट बाद आप यह दर्ज कर सकते हैं
+Please tell the customer why|ગ્રાહકને કારણ જણાવો|ग्राहक को कारण बताएं
+Please tell the customer which part and when|ગ્રાહકને કયો પાર્ટ અને ક્યારે તે જણાવો|ग्राहक को बताएं कौन सा पार्ट और कब
+Please tell the customer why it cannot be fixed|ગ્રાહકને જણાવો કે રિપેર કેમ શક્ય નથી|ग्राहक को बताएं कि ठीक क्यों नहीं हो सकता
+Please keep the reason under 300 characters|કારણ 300 અક્ષરથી ઓછું રાખો|कारण 300 अक्षरों से कम रखें
+This time slot is full. Please choose another time|આ સમય સ્લોટ ભરાઈ ગયો છે. બીજો સમય પસંદ કરો|यह टाइम स्लॉट भर गया है. दूसरा समय चुनें
